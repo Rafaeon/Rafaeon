@@ -22,7 +22,6 @@ Sistema de geração aumentada por recuperação (RAG) com dashboard front-end p
 
 - Stack: front-end dedicado, Chart.js, Bootstrap, deploy via GitHub Actions
 - Status: ✅ Implementado e em produção
-- [Ver repositório] • [Ver dashboard]
 
 ![Dashboard RAG](images/rag-dashboard.jpeg)
 
@@ -34,7 +33,6 @@ CLI de higiene e auditoria de sistema para Windows, reescrito em C# .NET 10 a pa
 - Stack: .NET 10, C#, WPF, xUnit, GitHub Actions CI (Windows)
 - Versão: 0.3.0 (4 canais funcionais)
 - Status: 🚧 Repo local, GitHub ainda não criado
-- [Ver repositório] • [Ver dashboard]
 
 ![Dashboard RetroCleaner](images/retrocleaner.jpeg)
 
@@ -45,7 +43,6 @@ Sistema de controle de clientes e peças para empresa pequena. Ecossistema de 3 
 
 - Stack: .NET 8/9, EF Core 9, SQL Server, RabbitMQ
 - Status: ✅ Build e run OK
-- [Ver repositório] • [Ver dashboard]
 
 ![Dashboard ERP](images/erp.jpeg)
 
@@ -57,7 +54,6 @@ Sistema de gestão imobiliária com kanban de 6 etapas, presença por QR code, d
 - Stack: React, TypeScript, Tailwind, TanStack Start, Supabase, Vercel
 - Testes: 51 (17 unitários + 34 integração)
 - Status: ✅ Entrega final realizada
-- [Ver repositório] • [Ver dashboard]
 
 ![Dashboard CRM Imobiliário](images/crm-imobiliario.jpeg)
 
@@ -99,9 +95,9 @@ Meu laboratório caseiro de infraestrutura. Rede 192.168.50.0/24 com OPNsense, s
 ## 📫 Contato
 
 - E-mail: rafeltorress1@gmail.com
-- LinkedIn: [Seu LinkedIn]
+- LinkedIn: https://www.linkedin.com/in/rafael-torres-799523231
 - Localização: Florianópolis e Região, SC
 
 ---
 
-*Feito com ❤️ por Rafael Torres*
+*Rafael Torres*
